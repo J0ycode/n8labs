@@ -14,7 +14,7 @@ const services = [
 ];
 
 function Wordmark() {
-  return <span className="wordmark"><i className="brandmark" aria-hidden="true" />N8 Labs</span>;
+  return <span className="wordmark" role="img" aria-label="N8 Labs" />;
 }
 
 export default function Home() {
