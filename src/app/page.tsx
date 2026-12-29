@@ -32,7 +32,7 @@ export default function Home() {
         <p className="intro">Websites, point-of-sale systems and content platforms built around the way your business works.</p>
         <a className="text-link" href="#work">Explore our work <span aria-hidden="true">↓</span></a>
       </div>
-      <div className="sculpture"><Image src="/studio-loop.png" width={1000} height={890} priority sizes="(max-width: 700px) 100vw, 54vw" alt="A ribbed vermilion sculpture twisted into a continuous figure eight" /></div>
+      <div className="sculpture"><Image src="/studio-loop.webp" width={1000} height={890} priority sizes="(max-width: 700px) 100vw, 54vw" alt="A ribbed vermilion sculpture twisted into a continuous figure eight" /></div>
     </section>
     <section className="work wrap" id="work">
       <div className="section-heading"><h2>Selected <em>work.</em></h2><span className="label">Studio portfolio</span></div>
